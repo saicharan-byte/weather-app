@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEATHER APP</title>
+    <link rel="stylesheet" href="index.css">
+    <script type="text/javascript" src="index.js"></script>
+</head>
+<body>
+    <header>
+        <img src="images/weather.png" alt=""/>
+        <label>Weather app</label>
+    </header>
+    <section>
+        <div class="container">
+            <div class="iput-group">
+                <input type="text" id="citynames" placeholder="Enter city name "/>
+                <button onclick="loadData()">Search</button>
+
+            </div>
+            <div class="weatherdetails" id="weatherdetails"></div>
+            <div class="errormsg" id="errormsg"></div>
+         </div>
+        
+    </section>
+    <footer>Copyright @ All rights reserved</footer>
+</body>
+</html>
